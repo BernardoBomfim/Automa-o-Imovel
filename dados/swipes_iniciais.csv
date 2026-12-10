@@ -1,0 +1,40 @@
+id;secao_origem;imovel;endereco;preco_mil;area;condominio;parque_km;max_km;bongiovani_km;status_original;decisao;peso;motivos;observacao
+L01;lista_principal;Ville Felicittà 1;Pq. das Cerejeiras;296-315;55-65 m², varanda gourmet;400-430;1,7;2,0;1,9;Favorito;favorito;2;;Confirmar portaria 24 h do bloco
+L03;lista_principal;Edifício Arbore;R. Olívio Crepaldi, 345 – Jd. Eldorado;380-399;57 m², varanda gourmet;nao_informado;0,9;0,2;3,0;Atende;aceita;1;;
+L04;lista_principal;Ap. no Pq. das Cerejeiras (sem nome);Pino: Pq. das Cerejeiras;365;55 m², varanda, elevador;450;1,5;1,8;2,0;Atende;aceita;1;;Prédio não confirmado
+L05;lista_principal;Ap. novo no Jd. Jequitibás (AP1378, Projeta);Jd. Jequitibás;300;56 m², suíte, 2 vagas, varanda gourmet, 2026, aceita MCMV;466;2,8;1,1;3,7;Favorito;favorito;2;;Favorito apesar de longe do parque: sinal de que prédio novo/varanda/preço pesam
+L08;lista_principal;Cond. Parque Príncipe de Mônaco;R. Alvino Gomes Teixeira, 435 – Pq. Furquim;219-320;94 m² (o de 320);320;2,8;1,8;3,8;Atende em parte;aceita;0,5;;
+L10;lista_principal;Ap. no Pq. Bandeirantes (sem nome);Pino: Pq. Bandeirantes;210-260;39 m², elevador;380;1,6;0,8;3,8;Atende em parte;aceita;0,5;;Prédio não confirmado
+L11;lista_principal;Ap. em Pq./Vila Furquim (sem nome);Pino: Pq. Furquim;200-290;54-80 m²;420;3,0;2,2;3,7;Atende em parte;aceita;0,5;;Prédio não confirmado
+L18;lista_principal;Ap. no Conj. Hab. Mário Amato;Pino: Mário Amato;229;42 m²;nao_informado;5,6;3,3;5,4;Confirmar com corretor;nao_usado;0;;Sem decisão sua: fica fora do treino até decidir
+L19;lista_principal;Edifício Francisco Akinaga;R. Rui Barbosa, 184 – Centro;350;97 m², varanda;670;1,4;2,9;2,2;Em análise;nao_usado;0;;Quebra portaria (só horário comercial), sem decisão sua
+L20;lista_principal;Condomínio no Jd. Bela Daria (3 quartos);R. Emílio Trevisan;350;133 m², suíte;590;0,3;2,9;0,8;Confirmar com corretor;nao_usado;0;;3 quartos: depende da pendência do perfil
+L21;lista_principal;Santa Helena Cond. Residencial (3 quartos);R. Rui Barbosa, 1736;230-330;94 m², suíte;550-750;0,4;1,4;2,2;Em análise;nao_usado;0;;3 quartos: depende da pendência do perfil
+R00;regua;Régua – R. Cap. Alberto Mendes Júnior, 100;Vila Liberdade;400;64 m², sacada, mobiliado;420;0,2;2,4;0,8;Favorito;favorito;2;;Portaria remota (conflita com obrigatório)
+P01;parecidos;Ap. semimobiliado perto do Campus I;Vila Liberdade (provável prédio da régua);395;64 m², sacada;nao_informado;0,2;2,4;0,8;Favorito;favorito;2;;
+P02;parecidos;Edifício Vale Verde;Av. Onze de Maio, 33 – Vila Formosa;200-280;72-81 m²;320-350;0,0;2,5;0,9;Descartado;rejeita;1;sem_portaria|sem_varanda;Rejeitado mesmo colado no parque e barato: portaria pesa muito
+P03;parecidos;Ed. Residencial Av. da Saudade;Cidade Universitária;210;57 m², sacada;260;0,4;2,2;0,8;Atende em parte;aceita;0,5;;Portaria não citada
+P04;parecidos;Edifício Dahiane;Vila Euclides;300;68 m², suíte;nao_informado;0,4;2,4;1,3;Descartado;rejeita;1;sem_varanda;
+P05;parecidos;Edifício Aurora;R. José Bongiovani, 1138 – Vila Liberdade;270;62 m², suíte;nao_informado;0,8;2,1;1,0;Descartado;rejeita;1;sem_varanda;
+P06;parecidos;Edifício Petite Maison;Jd. Aquinópolis;325-330;60 m², sacada, planejados;440;1,0;2,1;1,1;Atende;aceita;1;;Imóvel alugado
+P07;parecidos;Residencial Beatriz Nunes Perecim;Jd. Icaraí;265;70 m², sacada;350;1,0;1,4;2,0;Descartado;rejeita;1;outro;Motivo não registrado (doc dizia: mais longe do parque)
+P08;parecidos;Ap. perto do Campus I (sem nome);Vila Mathilde Vieira (não verificado);220-230;60-64 m²;295;;;;Descartado;rejeita;1;localizacao_suspeita;
+P09;parecidos;Ap. na Vila Liberdade (sem nome);Vila Liberdade (não verificado);210;65 m²;nao_informado;;;;Descartado;rejeita;1;anuncio_incompleto;
+D01;descartados;Edifício Pioneiro José Bongiovani;R. Manoel Espinhosa, 185;330-400;;700-980;0,4;;0,0;Descartado;rejeita;1;condominio_alto;
+D02;descartados;Residencial Jerônimo Vilela;R. Padre João Goetz, 1111;380;;530;1,5 a pé;;;Descartado;rejeita;1;condominio_alto|longe;
+D03;descartados;Cond. Príncipe da Holanda;R. Aristides Pinto Soares, 410;207-260;39-40 m²;;;;;Descartado;rejeita;1;pequeno|longe;
+D04;descartados;Place Essenza;R. Angelina Berton de Azevedo, 10;231-269;;;;;;Descartado;rejeita;1;longe;
+D05;descartados;Edifício Alexandre Fernandes;Centro;230;;;;;;Descartado;rejeita;1;sem_vaga;
+D06;descartados;Cond. Reserva Santa Clara;R. Amélio Domingos Mungo, 772;230-265;;;;;;Descartado;rejeita;1;longe;
+D07;descartados;Residencial Istanbul;R. Maria Aparecida Cuissi Cesco, 807;250-285;;;;;;Descartado;rejeita;1;longe|localizacao_suspeita;
+D08;descartados;Ap. em construção no Jd. Novo Bongiovani;Jd. Novo Bongiovani;250;;;;;;Descartado;rejeita;1;longe;
+D09;descartados;Ap. no Jd. Maracanã;Jd. Maracanã;218;;;;;;Descartado;rejeita;1;sem_vaga|longe;
+D10;descartados;Ap. no Jd. Vale Verde;Jd. Vale Verde;385-390;;;;;;Descartado;rejeita;1;longe|caro;
+D11;descartados;Residencial Ville Conquisttà;R. Alexandre Buchala, 295;289;;;;;;Filtrado;filtrado;0;sem_portaria|sem_vaga;Filtro rígido (portaria remota): não treina, fica registrado
+D12;descartados;Ville Felicittà 2 (AP0218);Pq. das Cerejeiras;365;;;;;;Filtrado;filtrado;0;sem_portaria;Filtro rígido (portaria remota)
+D13;descartados;Ap. na Vila Jesus (ZAP);Vila Jesus;380;;;;;;Filtrado;filtrado;0;sem_portaria;Filtro rígido (portaria remota)
+D14;descartados;Eco Palace 2;Av. Juscelino Kubitschek, 7741;270;;;;;;Filtrado;filtrado;0;sem_portaria|localizacao_suspeita;Filtro rígido
+D15;descartados;Residencial Florindo Galante;Jd. Paulistano;320;;;;;;Filtrado;filtrado;0;tres_quartos|sem_portaria;Filtro rígido
+D16;descartados;Edifício Virgílio Reis;Vila São Jorge;297,5;;1400;;;;Filtrado;filtrado;0;tres_quartos|condominio_alto;Filtro rígido
+D17;descartados;Ap. da Vila Jesus (link original);Vila Jesus;429;;;~2;;;Filtrado;filtrado;0;caro;Filtro rígido (acima do teto)
+D18;descartados;Residencial Primavera;R. Tambaú, 36;449;;;;;;Filtrado;filtrado;0;caro|tres_quartos;Filtro rígido

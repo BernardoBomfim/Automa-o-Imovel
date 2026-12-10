@@ -1,0 +1,22 @@
+{
+  "versao": "v1",
+  "data": "2026-12-10",
+  "obrigatorios": {
+    "tipo": "apartamento",
+    "quartos": 2,
+    "portaria": "fisica",
+    "preco_max": 400000,
+    "cidade": "Presidente Prudente"
+  },
+  "pesos": {
+    "parque_do_povo": {"peso": 0.30, "limite_km": 1.0, "zero_em_km": 3.5},
+    "max_atacadista": {"peso": 0.20, "limite_km": 3.0, "zero_em_km": 5.0, "lojas": ["Eldorado", "Guanabara", "Cedral"]},
+    "jardim_bongiovani": {"peso": 0.20, "limite_km": 2.0, "zero_em_km": 4.0},
+    "preco_meta": {"peso": 0.10, "meta": 300000, "zero_em": 400000},
+    "condominio": {"peso": 0.10, "limite": 500, "nao_informado": 0},
+    "vaga": {"peso": 0.10}
+  },
+  "secundarios_peso_zero": ["varanda", "area_m2", "mobiliado", "predio_novo", "acesso_rodovia_cocal", "alpha_up", "preco_m2"],
+  "multiplicador_localizacao": {"confirmada": 1.0, "rua": 0.8, "nao_confirmada": 0.6},
+  "nota_sobre_limites": "zero_em_km e zero_em sao suposicoes para suavizar o degrau; ajustar se o Bernardo quiser"
+}
